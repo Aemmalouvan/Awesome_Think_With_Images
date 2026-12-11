@@ -307,3 +307,12 @@ If you find our survey and this repository useful for your research, please cons
 ```
 
 Join them! Start with a [good first issue](https://github.com/Aemmalouvan/Awesome_Think_With_Images/issues?q=label%3A%22good+first+issue%22).
+
+
+## 🔐 API Note
+You are responsible for your API keys and quota.
+Do not commit secrets to code.
+## 🤝 Contributing
+Add examples for new API endpoints.
+## 📄 License
+MIT
