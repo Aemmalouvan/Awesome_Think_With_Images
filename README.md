@@ -316,3 +316,26 @@ Do not commit secrets to code.
 Add examples for new API endpoints.
 ## 📄 License
 MIT
+
+
+## Architecture
+
+```
+Awesome_Think_With_Images/
+├── src/main/java/com/example/Awesome_Think_With_Images/
+│   ├── controller/     # REST endpoints
+│   ├── service/        # Business logic
+│   ├── repository/     # Data access (JPA)
+│   └── model/          # Domain entities
+├── src/test/           # Unit + integration tests
+└── docker/             # Dockerfiles & compose files
+```
+
+```mermaid
+graph LR
+  Client --> API[REST Controller]
+  API --> Service[Business Service]
+  Service --> Repo[Repository]
+  Repo --> DB[(Database)]
+  DB --> Cache[(Redis Cache)]
+```
